@@ -30,7 +30,7 @@ public record DrillComponent(int fuel) implements TooltipAppender {
 
 
     public DrillComponent reduce(int fuel) {
-        return new DrillComponent(MathHelper.clamp(fuel - 1, 0, MAX_FUEL));
+        return new DrillComponent(MathHelper.clamp(fuel - 3, 0, MAX_FUEL));
     }
 
     public DrillComponent increase(int fuel) {

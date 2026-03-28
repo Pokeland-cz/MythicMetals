@@ -175,7 +175,7 @@ public class MythrilDrill extends MiningToolItem implements AutoRepairable {
                 if (!stack.contains(MythicDataComponents.PROMETHEUM)) {
                     stack.set(MythicDataComponents.PROMETHEUM, PrometheumComponent.DEFAULT);
                 }
-                if (Math.floor(world.getTime() % 20) == 0.0) {
+                if (Math.floor(world.getTime() % 40) == 0.0) {
                     stack.set(MythicDataComponents.DRILL, drillComponent.increase(drillComponent.fuel()));
                 }
                 PrometheumComponent.tickAutoRepair(stack, world);
