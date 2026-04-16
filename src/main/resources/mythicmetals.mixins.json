@@ -31,7 +31,8 @@
     "PlayerEntityMixin",
     "PowderSnowBlockMixin",
     "RangedWeaponItemMixin",
-    "TableBonusLootConditionMixin"
+    "TableBonusLootConditionMixin",
+    "ServerPlayerEntityMixin"
   ],
   "client": [
     "CapeFeatureRendererMixin",
