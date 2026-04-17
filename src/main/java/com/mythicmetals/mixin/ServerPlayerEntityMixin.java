@@ -50,7 +50,7 @@ public abstract class ServerPlayerEntityMixin {
                 // Safety Check: Make sure the spawn world actually exists/loaded
                 if (spawnWorld != null) {
                     // Teleport them directly to the world's default spawn coordinates
-                    player.teleport(spawnWorld, spawnWorld.getSpawnPos().getX(), spawnWorld.getSpawnPos().getY(), spawnWorld.getSpawnPos().getZ(), player.getYaw(), player.getPitch());
+                    player.teleport(spawnWorld, 0, 66, 27, -180, 0);
 
                     // Send the warning message
                     player.sendMessage(Text.literal("§c[Event Security] Celestium gear není dovolen v event světě!"));
